@@ -1,16 +1,6 @@
-# mp3rgui translation template.
-#
-# Translate only the msgstr lines. Leave msgid and msgctxt unchanged.
-# Keep placeholders such as {count}, {n}, and {} exactly as they appear;
-# named ones may be reordered. An empty msgstr shows the English text.
-# Do not mark an entry fuzzy: that flag is compiled as a finished translation.
-# Name yourself in your language file, in a header comment:
 #   # Translators:
-#   # Your Name
-# The entry whose context is "language name" is this language's own name
-# in the Language menu, for example "Português (Brasil)".
-# Refresh this file with scripts/update-mp3rgui-pot.sh when the GUI text changes.
-
+#   # agamora
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: mp3rgui\n"
