@@ -281,7 +281,7 @@ msgstr "Modo envolvente (wrap)"
 
 #: src/ui/options.rs:36
 msgid "Allow gain values to wrap around 0–255 instead of saturating. Disables the clipping check. CLI -w. Rarely useful — leave off."
-msgstr "Permite que los valores de ganancia den la vuelta entre 0 y 255 en lugar de saturarse. Desactiva la comprobación de recorte. CLI -w. Rara vez es útil — déjalo desactivado."
+msgstr "Permite el desbordamiento cíclico (0–255) en vez de saturar. Desactiva la comprobación de recorte (clipping). CLI -w. Rara vez es útil — déjalo desactivado."
 
 #: src/ui/options.rs:41
 msgid "MP3 tags:"
@@ -486,7 +486,7 @@ msgstr "RG guardado"
 
 #: src/ui/table.rs:165
 msgid "Existing ReplayGain/undo tags read from the file. Run Analysis > Check Stored Tags to populate. Hover a cell for full tag details."
-msgstr "Etiquetas ReplayGain/deshacer existentes leídas del archivo. Ejecuta Análisis > Comprobar etiquetas guardadas para rellenar. Pasa el ratón por una celda para ver todos los detalles."
+msgstr "Etiquetas ReplayGain/deshacer existentes leídas del archivo. Ejecuta Análisis > Comprobar etiquetas guardadas para rellenar. Pasa el puntero sobre una celda para ver todos los detalles."
 
 #: src/ui/table.rs:174
 msgid "Bitrate"
@@ -617,7 +617,7 @@ msgstr "= {} dB"
 
 #: src/ui/mod.rs:132
 msgid "Stereo / Dual Channel MP3s only. Mono and joint stereo files are refused."
-msgstr "Solo MP3 estéreo o canal dual. Se rechazan los archivos mono y joint stereo."
+msgstr "Solo MP3 estéreo / doble canal. Se rechazan los archivos mono y joint stereo."
 
 #: src/ui/mod.rs:153
 msgid "Apply manual gain"
